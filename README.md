@@ -1,2 +1,22 @@
-# codealpha_webscrapping
-Web Scraping Quotes Project is a Python-based project that demonstrates how to extract data from websites automatically. In this project, we scrape quotes, authors, and associated tags from Quotes to Scrape , a practice website for learning web scraping. The extracted data is stored in a clean and structured CSV , ready for analysis or further use.
+# Web Scraping Quotes Project
+
+## Overview
+This project demonstrates web scraping using Python to extract quotes, authors, and tags from [Quotes to Scrape](http://quotes.toscrape.com). The data is collected, cleaned, and saved into a structured CSV file for further analysis.
+
+## Features
+- Scrape quotes, authors, and tags from web pages.
+- Store data in a Pandas DataFrame.
+- Export data to CSV for further analysis.
+- Fully commented and beginner-friendly Python code.
+
+## Tools & Libraries
+- **Python 3.x**
+- **requests** – For sending HTTP requests to access web pages.
+- **BeautifulSoup4** – For parsing and navigating HTML content.
+- **pandas** – For organizing and saving data into CSV.
+
+## Installation
+1. Clone the repository:
+```bash
+git clone <repository-url>
+
